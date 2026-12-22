@@ -1,0 +1,6 @@
+{
+  "name": "InstaPro",
+  "description": "A modern Instagram-inspired social media application with feeds, reels, stories, and direct messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-instapro-b0aa338d-c433-48f8-97bb-a6759ae271c6</string>
+    <string name="default_web_client_id" translatable="false">191212293124-l4f390c5gd0bt3394jujkerrgul0jsnv.apps.googleusercontent.com</string>
+</resources>

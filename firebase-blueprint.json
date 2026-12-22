@@ -1,0 +1,58 @@
+{
+  "entities": {
+    "User": {
+      "path": "users/{userId}",
+      "schema": {
+        "uid": "string",
+        "username": "string",
+        "displayName": "string",
+        "bio": "string",
+        "profileImageUrl": "string",
+        "followerCount": "number",
+        "followingCount": "number",
+        "isPrivate": "boolean"
+      }
+    },
+    "Post": {
+      "path": "posts/{postId}",
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "username": "string",
+        "userProfileUrl": "string",
+        "imageUrl": "string",
+        "caption": "string",
+        "likesCount": "number",
+        "commentsCount": "number",
+        "timestamp": "timestamp"
+      }
+    },
+    "Story": {
+      "path": "stories/{storyId}",
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "username": "string",
+        "userProfileUrl": "string",
+        "mediaUrl": "string",
+        "timestamp": "timestamp",
+        "expiresAt": "timestamp"
+      }
+    },
+    "Reel": {
+      "path": "reels/{reelId}",
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "username": "string",
+        "userProfileUrl": "string",
+        "videoUrl": "string",
+        "caption": "string",
+        "likesCount": "number",
+        "commentsCount": "number",
+        "musicTitle": "string",
+        "timestamp": "timestamp"
+      }
+    }
+  }
+}
